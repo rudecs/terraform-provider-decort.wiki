@@ -47,7 +47,7 @@ Terraform провайдер для платформы DECORT с API верси�
      - [**decort_delete_images**](https://github.com/rudecs/terraform-provider-decort/wiki/07.11-Resource-функция-decort_delete_images-удаление-нескольких-образов.) - удаление образов
      - [**decort_pfw**](https://github.com/rudecs/terraform-provider-decort/wiki/07.12--Resource-функция-decort_pfw--управление-правилами-трансляции-сетевых-портов-для-виртуальных-серверов.) - управление правилами трансляции сетевых портов для виртуальных серверов.
      - [**decort_snapshot**](https://github.com/rudecs/terraform-provider-decort/wiki/07.5-Resource-функция-decort_snapshot-управление-снапшотами.) - управление snapshot
-     - [**decort_sep**](https://github.com/rudecs/terraform-provider-decort/wiki/07.14-Resource-функция-decort_sep-управление-sep.) - управление sep
+     - [**decort_sep**](https://github.com/rudecs/terraform-provider-decort/wiki/07.14-Resource-функция-decort_sep-управление-sep.) - управление sep, *необходимы права администратора*.
      - [**decort_sep_config**](https://github.com/rudecs/terraform-provider-decort/wiki/07.13-Resource-функция-decort_sep_config-управление-конфигурацией-sep) - управление конфигурацией sep, *необходимы права администратора*.
      - [**decort_pcidevice**](https://github.com/rudecs/terraform-provider-decort/wiki/07.15-Resource-функция-decort_pcidevice-управление-устройством) - управление pcidevice, *необходимы права администратора*.
 8. [Полезные советы.](https://github.com/rudecs/terraform-provider-decort/wiki/08.--%D0%9F%D0%BE%D0%BB%D0%B5%D0%B7%D0%BD%D1%8B%D0%B5-%D1%81%D0%BE%D0%B2%D0%B5%D1%82%D1%8B.)
