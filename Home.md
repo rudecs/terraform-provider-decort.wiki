@@ -1,24 +1,32 @@
 Terraform провайдер для платформы DECORT с API версии 3.8.х и выше.
-1. [Введение.](https://github.com/rudecs/terraform-provider-decort/wiki/01.-%D0%92%D0%B2%D0%B5%D0%B4%D0%B5%D0%BD%D0%B8%D0%B5)
+1. [Введение](https://github.com/rudecs/terraform-provider-decort/wiki/01.-Введение)
 2. [Пример работы](https://github.com/rudecs/terraform-provider-decort/wiki/02.-Пример-работы)
-3. [Обзор облачной платформы DECORT.](https://github.com/rudecs/terraform-provider-decort/wiki/03.-%D0%9E%D0%B1%D0%B7%D0%BE%D1%80-%D0%BE%D0%B1%D0%BB%D0%B0%D1%87%D0%BD%D0%BE%D0%B9-%D0%BF%D0%BB%D0%B0%D1%82%D1%84%D0%BE%D1%80%D0%BC%D1%8B-DECORT.)
-     - [Основные понятия.](https://github.com/rudecs/terraform-provider-decort/wiki/03.-%D0%9E%D0%B1%D0%B7%D0%BE%D1%80-%D0%BE%D0%B1%D0%BB%D0%B0%D1%87%D0%BD%D0%BE%D0%B9-%D0%BF%D0%BB%D0%B0%D1%82%D1%84%D0%BE%D1%80%D0%BC%D1%8B-DECORT.#%D0%9E%D1%81%D0%BD%D0%BE%D0%B2%D0%BD%D1%8B%D0%B5-%D0%BF%D0%BE%D0%BD%D1%8F%D1%82%D0%B8%D1%8F)
-     - [Способы авторизации.](https://github.com/rudecs/terraform-provider-decort/wiki/03.-%D0%9E%D0%B1%D0%B7%D0%BE%D1%80-%D0%BE%D0%B1%D0%BB%D0%B0%D1%87%D0%BD%D0%BE%D0%B9-%D0%BF%D0%BB%D0%B0%D1%82%D1%84%D0%BE%D1%80%D0%BC%D1%8B-DECORT.#%D0%A1%D0%BF%D0%BE%D1%81%D0%BE%D0%B1%D1%8B-%D0%B0%D0%B2%D1%82%D0%BE%D1%80%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D0%B8)
-4. [Работа с terraform провайдером DECORT](https://github.com/rudecs/terraform-provider-decort/wiki/04.-Работа-с-Terraform)
-     - [Назначение.](https://github.com/rudecs/terraform-provider-decort/wiki/04.-%D0%9E%D0%B1%D0%B7%D0%BE%D1%80-Terraform-%D0%BF%D1%80%D0%BE%D0%B2%D0%B0%D0%B9%D0%B4%D0%B5%D1%80%D0%B0-DECORT.#%D0%9D%D0%B0%D0%B7%D0%BD%D0%B0%D1%87%D0%B5%D0%BD%D0%B8%D0%B5)
-     - [Системные требования.](https://github.com/rudecs/terraform-provider-decort/wiki/04.-%D0%9E%D0%B1%D0%B7%D0%BE%D1%80-Terraform-%D0%BF%D1%80%D0%BE%D0%B2%D0%B0%D0%B9%D0%B4%D0%B5%D1%80%D0%B0-DECORT.#%D0%A1%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D0%BD%D1%8B%D0%B5-%D1%82%D1%80%D0%B5%D0%B1%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F)
-     - [Установка](https://github.com/rudecs/terraform-provider-decort/wiki/04.-Обзор-Terraform-провайдера-DECORT.#Установка)
-     - [Сборка из исходных кодов](https://github.com/rudecs/terraform-provider-decort/wiki/04.-Обзор-Terraform-провайдера-DECORT.#Сборка-из-исходных-кодов)
-5. [Инициализация Terraform провайдера DECORT.](https://github.com/rudecs/terraform-provider-decort/wiki/05.-%D0%98%D0%BD%D0%B8%D1%86%D0%B8%D0%B0%D0%BB%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D1%8F-Terraform-%D0%BF%D1%80%D0%BE%D0%B2%D0%B0%D0%B9%D0%B4%D0%B5%D1%80%D0%B0-DECORT.)
-     - [Список аргументов для инициализации.](https://github.com/rudecs/terraform-provider-decort/wiki/05.-%D0%98%D0%BD%D0%B8%D1%86%D0%B8%D0%B0%D0%BB%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D1%8F-Terraform-%D0%BF%D1%80%D0%BE%D0%B2%D0%B0%D0%B9%D0%B4%D0%B5%D1%80%D0%B0-DECORT.#%D0%A1%D0%BF%D0%B8%D1%81%D0%BE%D0%BA-%D0%B0%D1%80%D0%B3%D1%83%D0%BC%D0%B5%D0%BD%D1%82%D0%BE%D0%B2-%D0%B4%D0%BB%D1%8F-%D0%B8%D0%BD%D0%B8%D1%86%D0%B8%D0%B0%D0%BB%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D0%B8)
-     - [Пример инициализации.](https://github.com/rudecs/terraform-provider-decort/wiki/05.-%D0%98%D0%BD%D0%B8%D1%86%D0%B8%D0%B0%D0%BB%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D1%8F-Terraform-%D0%BF%D1%80%D0%BE%D0%B2%D0%B0%D0%B9%D0%B4%D0%B5%D1%80%D0%B0-DECORT.#%D0%9F%D1%80%D0%B8%D0%BC%D0%B5%D1%80-%D0%B8%D0%BD%D0%B8%D1%86%D0%B8%D0%B0%D0%BB%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D0%B8)
-6. [Data source функции Terraform провайдера DECORT.](https://github.com/rudecs/terraform-provider-decort/wiki/06.-Data-source-%D1%84%D1%83%D0%BD%D0%BA%D1%86%D0%B8%D0%B8-Terraform-%D0%BF%D1%80%D0%BE%D0%B2%D0%B0%D0%B9%D0%B4%D0%B5%D1%80%D0%B0-DECORT.)
-     - [**decort_resgroup**](https://github.com/rudecs/terraform-provider-decort/wiki/06.01-Data-функция-decort_resgroup-получение-информации-о-ресурсной-группе) - получение информации о ресурсной группе.
-     - [**decort_kvmvm**](https://github.com/rudecs/terraform-provider-decort/wiki/06.02-Data-функция-decort_kvmvm-получение-информации-о-виртуальной-машине-на-базе-KVM) - получение информации о виртуальной машине, созданной на базе системы виртуализации KVM.
-     - [**decort_disk**](https://github.com/rudecs/terraform-provider-decort/wiki/06.03-Data-функция-decort_disk-получение-информации-о-диске) - получение информации о ресурсе хранения ("disk").
-     - [**decort_vins**](https://github.com/rudecs/terraform-provider-decort/wiki/06.04-Data-функция-decort_vins-получение-информации-о-ViNS) - получение информации о виртуальном сетевом сегменте (Virtual Network Segment, "ViNS").
-     - [**decort_account**](https://github.com/rudecs/terraform-provider-decort/wiki/06.05-Data-функция-decort_account-получение-информации-об-аккаунте) - получение информации об аккаунте
-     - [**decort_image_list**](https://github.com/rudecs/terraform-provider-decort/wiki/06.06-Data-функция-decort_image_list-получение-информации-об-образах) - получение информации об образах (_image_), *необходимы права администратора*
+3. [Обзор облачной платформы DECORT](https://github.com/rudecs/terraform-provider-decort/wiki/03.-Обзор-облачной-платформы-DECORT)
+     - [Основные понятия](https://github.com/rudecs/terraform-provider-decort/wiki/03.-Обзор-облачной-платформы-DECORT#Основные-понятия)
+     - [Способы авторизации](https://github.com/rudecs/terraform-provider-decort/wiki/03.-Обзор-облачной-платформы-DECORT#Способы-авторизации)
+     - [Пользовательская и административная группы API](https://github.com/rudecs/terraform-provider-decort/wiki/03.-Обзор-облачной-платформы-DECORT#Пользовательская-и-административная-группы-api)
+4. [Начало работы с terraform провайдером DECORT](https://github.com/rudecs/terraform-provider-decort/wiki/04.-Начало-работы-с-terraform-провайдером-DECORT)
+     - [Установка Terraform провайдера DECORT](https://github.com/rudecs/terraform-provider-decort/wiki/04.01-Установка-Terraform-провайдера-DECORT)
+     - [Инициализация Terraform провайдера DECORT](https://github.com/rudecs/terraform-provider-decort/wiki/04.02-Инициализация-Terraform-провайдера-DECORT)
+     - [Переключение между группами API](https://github.com/rudecs/terraform-provider-decort/wiki/04.03-Переключение-между-группами-API)
+     - [Получение gid или grid_id](https://github.com/rudecs/terraform-provider-decort/wiki/04.04-Получение-gid-или-grid_id)
+5. [Работа с terraform](https://github.com/rudecs/terraform-provider-decort/wiki/05.-Работа-с-terraform)
+     - [Импортирование ресурсов](https://github.com/rudecs/terraform-provider-decort/wiki/05.01-Импортирование-ресурсов)
+     - [Работа с таймаутами](https://github.com/rudecs/terraform-provider-decort/wiki/05.02-Работа-с-таймаутами)
+6. [Data source функции Terraform провайдера DECORT](https://github.com/rudecs/terraform-provider-decort/wiki/06.-Data-source-функции-Terraform-провайдера-DECORT)
+     - [Пользовательская группа API](https://github.com/rudecs/terraform-provider-decort/wiki/06.01-Пользовательская-группа-API)
+         - [**decort_resgroup**](https://github.com/rudecs/terraform-provider-decort/wiki/06.01.02-Data-функция-decort_resgroup-получение-информации-о-ресурсной-группе) - получение информации о ресурсной группе
+         - [**decort_kvmvm**](https://github.com/rudecs/terraform-provider-decort/wiki/06.01.01-Data-функция-decort_kvmvm-получение-информации-о-виртуальной-машине-на-базе-KVM) - получение информации о виртуальной машине, созданной на базе системы виртуализации KVM.
+         - [**decort_disk**](https://github.com/rudecs/terraform-provider-decort/wiki/06.01.03-Data-функция-decort_disk-получение-информации-о-диске) - получение информации о ресурсе хранения ("disk").
+         - [**decort_vins**](https://github.com/rudecs/terraform-provider-decort/wiki/06.01.04-Data-функция-decort_vins-получение-информации-о-ViNS) - получение информации о виртуальном сетевом сегменте (Virtual Network Segment, "ViNS").
+         - [**decort_account**](https://github.com/rudecs/terraform-provider-decort/wiki/06.01.05-Data-функция-decort_account-получение-информации-об-аккаунте) - получение информации об аккаунте
+         - [**decort_image_list**](https://github.com/rudecs/terraform-provider-decort/wiki/06.06-Data-функция-decort_image_list-получение-информации-об-образах) - получение информации об образах (_image_)
+     - []()
+
+
+
+
+
      - [**decort_image**](https://github.com/rudecs/terraform-provider-decort/wiki/06.07-Data-функция-decort_image-получение-информации-об-образе) - получение информации об образе (_image_), например, о дисковом ресурсе с образом операционной системы, *необходимы права администратора*.
      - [**decort_grid_list**](https://github.com/rudecs/terraform-provider-decort/wiki/06.08-Data-функция-decort_grid_list-получение-списков-доступных-платформ) - получение списка с информацией о доступных платформах, *необходимы права администратора*
      - [**decort_grid**](https://github.com/rudecs/terraform-provider-decort/wiki/06.09-Data-функция-decort_grid-получение-информации-о-grid) - получение информации о доступной платформе, *необходимы права администратора*
