@@ -20,18 +20,25 @@ Terraform провайдер для платформы DECORT с API верси�
          - [**decort_disk**](https://github.com/rudecs/terraform-provider-decort/wiki/06.01.03-Data-функция-decort_disk-получение-информации-о-диске) - получение информации о ресурсе хранения ("disk").
          - [**decort_vins**](https://github.com/rudecs/terraform-provider-decort/wiki/06.01.04-Data-функция-decort_vins-получение-информации-о-ViNS) - получение информации о виртуальном сетевом сегменте (Virtual Network Segment, "ViNS").
          - [**decort_account**](https://github.com/rudecs/terraform-provider-decort/wiki/06.01.05-Data-функция-decort_account-получение-информации-об-аккаунте) - получение информации об аккаунте
-         - [**decort_image_list**](https://github.com/rudecs/terraform-provider-decort/wiki/06.06-Data-функция-decort_image_list-получение-информации-об-образах) - получение информации об образах (_image_)
+         - [**decort_image_list**](https://github.com/rudecs/terraform-provider-decort/wiki/06.01.06-Data-функция-decort_image_list-получение-информации-об-образах) - получение информации об образах (_image_)
+         - [**decort_image**](https://github.com/rudecs/terraform-provider-decort/wiki/06.01.07-Data-функция-decort_image-получение-информации-об-образе) - получение информации об образе (_image_)
+         - [**decort_locations_list**](https://github.com/rudecs/terraform-provider-decort/wiki/06.01.08-Data-функция-decort_locations_list-получение-списка-доступных-площадок) - получение списка доступных площадок (_gid/grid_id_)
+         - [**decort_location_url**](https://github.com/rudecs/terraform-provider-decort/wiki/06.01.09-Data-функция-decort_location_url-получение-url-площадки) - получение url площадки
+         - [**decort_image_list_stacks**](https://github.com/rudecs/terraform-provider-decort/wiki/06.01.10-Data-функция-decort_image_list_stacks-получение-информации-о-доступных-для-образа-stacks) - получение информации о доступном stacks по id образа
+         - [**decort_snapshot_list**](https://github.com/rudecs/terraform-provider-decort/wiki/06.01.11-Data-функция-decort_snapshot_list-получение-информации-о-snapshots) - получение информации о snapshots
+         - [**decort_rg_list**](https://github.com/rudecs/terraform-provider-decort/wiki/06.01.12-Data-функция-decort_rg_list-получение-информации-о-всех-ресурсных-группах) - получение информации о всех доступных ресурсных группах.
+         - [**decort_disk_list**](https://github.com/rudecs/terraform-provider-decort/wiki/06.01.13-Data-функция-decort_disk_list-получение-информации-о-всех-дисках) - получение информации о всех доступных дисках
+         - [**decort_vins_list**](https://github.com/rudecs/terraform-provider-decort/wiki/06.01.14-Data-функция-decort_vins_list-получение-информации-о-всех-виртуальных-сетях) - получение информации о всех доступных виртуальных сетях
+         - [**decort_extnet_list**](https://github.com/rudecs/terraform-provider-decort/wiki/06.01.15-Data-функция-decort_extnet_list-получение-информации-о-всех-доступных-внешних-сетях) - получение информации о всех доступных внешних сетях
      - []()
 
 
 
 
 
-     - [**decort_image**](https://github.com/rudecs/terraform-provider-decort/wiki/06.07-Data-функция-decort_image-получение-информации-об-образе) - получение информации об образе (_image_), например, о дисковом ресурсе с образом операционной системы, *необходимы права администратора*.
+
      - [**decort_grid_list**](https://github.com/rudecs/terraform-provider-decort/wiki/06.08-Data-функция-decort_grid_list-получение-списков-доступных-платформ) - получение списка с информацией о доступных платформах, *необходимы права администратора*
      - [**decort_grid**](https://github.com/rudecs/terraform-provider-decort/wiki/06.09-Data-функция-decort_grid-получение-информации-о-grid) - получение информации о доступной платформе, *необходимы права администратора*
-     - [**decort_image_list_stacks**](https://github.com/rudecs/terraform-provider-decort/wiki/06.10-Data-функция-decort_image_list_stacks-получение-информации-о-доступных-для-образа-stacks) - получение информации о доступном stacks по id образа, *необходимы права администратора*
-     - [**decort_snapshot_list**](https://github.com/rudecs/terraform-provider-decort/wiki/06.11-Data-функция-decort_snapshot_list-получение-информации-о-snapshots) - получение информации о snapshots
      - [**decort_sep**](https://github.com/rudecs/terraform-provider-decort/wiki/06.12-Data-функция-decort_sep-получение-информации-о-sep) - получение информации о sep, *необходимы права администратора*.
      - [**decort_sep_list**](https://github.com/rudecs/terraform-provider-decort/wiki/06.13-Data-функция-decort_sep_list-получение-информации-о-всех-sep) - получение информации обо всех доступных sep, *необходимы права администратора*.
      - [**decort_sep_config**](https://github.com/rudecs/terraform-provider-decort/wiki/06.14-Data-функция-decort_sep_config-получение-информации-о-конфигурации-sep) - получение информации о конфигурации sep, *необходимы права администратора*.
@@ -41,10 +48,10 @@ Terraform провайдер для платформы DECORT с API верси�
      - [**decort_pcidevice_list**](https://github.com/rudecs/terraform-provider-decort/wiki/06.18-Data-функция-decort_pcidevice_list-получение-информации-о-всех-pcidevice) - получение информации о всех доступных pcidevice, *необходимы права администратора*.
      - [**decort_pcidevice**](https://github.com/rudecs/terraform-provider-decort/wiki/06.19-Data-функция-decort_pcidevice-получение-информации-о-pcidevice) - получение информации о pcidevice, *необходимы права администратора*.
      - [**decort_vgpu**](https://github.com/rudecs/terraform-provider-decort/wiki/06.20-Data-функция-decort_vgpu-получение-информации-о-виртуальном-графическом-устройстве) - получение информации о виртуальном графическом устройстве, *необходимы права администратора*.
-     - [**decort_rg_list**](https://github.com/rudecs/terraform-provider-decort/wiki/06.21-Data-функция-decort_rg_list-получение-информации-о-всех-ресурсных-группах) - получение информации о всех доступных ресурсных группах.
-     - [**decort_disk_list**](https://github.com/rudecs/terraform-provider-decort/wiki/06.22-Data-функция-decort_disk_list-получение-информации-о-всех-дисках) - получение информации о всех доступных дисках.
-     - [**decort_vins_list**](https://github.com/rudecs/terraform-provider-decort/wiki/06.23-Data-функция-decort_vins_list-получение-информации-о-всех-виртуальных-сетях) - получение информации о всех доступных виртуальных сетях.
-     - [**decort_extnet_list**](https://github.com/rudecs/terraform-provider-decort/wiki/06.24-Data-функция-decort_extnet_list-получение-информации-о-всех-доступных-внешних-сетях) - получение информации о всех доступных внешних сетях.
+
+
+
+
      - [**decort_extnet_default**](https://github.com/rudecs/terraform-provider-decort/wiki/06.25-Data-функция-decort_extnet_default-получение-информации-о-внешней-сети-по-умолчанию) - получение информации о доступной внешней сети, установленной по умолчанию.
      - [**decort_extnet_computes_list**](https://github.com/rudecs/terraform-provider-decort/wiki/06.26-Data-функция-decort_extnet_computes_list-получение-информации-о-вычислительных-ресурсах,-использующих-внешнюю-сеть) - получение информации о вычислительных мощностях, использующих внешнюю сеть.
      - [**decort_extnet**](https://github.com/rudecs/terraform-provider-decort/wiki/06.27-Data-функция-decort_extnet-получение-информации-о-внешней-сети) - получение информации о внешней сети.
