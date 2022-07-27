@@ -81,10 +81,12 @@ Terraform провайдер для платформы DECORT с API верси�
          - [**decort_sep_list**](https://github.com/rudecs/terraform-provider-decort/wiki/06.02.28-Data-функция-decort_sep_list-получение-информации-о-всех-sep) - получение информации обо всех доступных sep
          - [**decort_sep_pool**](https://github.com/rudecs/terraform-provider-decort/wiki/06.02.29-Data-функция-decort_sep_pool-получение-информации-о-pool-sep) - получение информации о pool sep
          - [**decort_sep**](https://github.com/rudecs/terraform-provider-decort/wiki/06.02.30-Data-функция-decort_sep-получение-информации-о-sep) - получение информации о sep
-7. [Resource функции Terraform провайдера DECORT.](https://github.com/rudecs/terraform-provider-decort/wiki/07.-Resource-%D1%84%D1%83%D0%BD%D0%BA%D1%86%D0%B8%D0%B8-Terraform-%D0%BF%D1%80%D0%BE%D0%B2%D0%B0%D0%B9%D0%B4%D0%B5%D1%80%D0%B0-DECORT.)
-     - [**decort_resgroup**](https://github.com/rudecs/terraform-provider-decort/wiki/07.01-Resource-функция-decort_resgroup-управление-ресурсными-группами) - управление ресурсными группами.
-     - [**decort_kvmvm**](https://github.com/rudecs/terraform-provider-decort/wiki/07.02-Resource-функция-decort_kvmvm-управление-виртуальными-машинами-на-базе-KVM) - управление виртуальными серверами, создаваемыми на базе системы виртуализации KVM.
-     - [**decort_disk**](https://github.com/rudecs/terraform-provider-decort/wiki/07.03-Resource-функция-decort_disk-управление-дисковыми-ресурсами) - управление дисковыми ресурсами.
+7. [Resource функции Terraform провайдера DECORT](https://github.com/rudecs/terraform-provider-decort/wiki/07.-Resource-функции-Terraform-провайдера-DECORT)
+     - [Пользовательская группа API](https://github.com/rudecs/terraform-provider-decort/wiki/07.01-Пользовательская-группа-API)
+         - [**decort_kvmvm**](https://github.com/rudecs/terraform-provider-decort/wiki/07.01.01-Resource-функция-decort_kvmvm-управление-виртуальными-машинами-на-базе-KVM) - управление виртуальными серверами, создаваемыми на базе системы виртуализации KVM
+         - [**decort_resgroup**](https://github.com/rudecs/terraform-provider-decort/wiki/07.01.02-Resource-функция-decort_resgroup-управление-ресурсными-группами) - управление ресурсными группами
+     
+- [**decort_disk**](https://github.com/rudecs/terraform-provider-decort/wiki/07.03-Resource-функция-decort_disk-управление-дисковыми-ресурсами) - управление дисковыми ресурсами.
      - [**decort_vins**](https://github.com/rudecs/terraform-provider-decort/wiki/07.04-Resource-функция-decort_vins-управление-виртуальными-сетевыми-сегментами) - управление виртуальными сетевыми сегментами.
      - [**decort_k8s**](https://github.com/rudecs/terraform-provider-decort/wiki/07.06-Resource-функция-decort_k8s-управление-кластером-kubernetes) - управление кластером
      - [**decort_k8s_wg**](https://github.com/rudecs/terraform-provider-decort/wiki/07.07-Resource-функция-decort_k8s_wg-управление-worker-groups-кластера) - управление worker group кластера
