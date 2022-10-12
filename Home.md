@@ -14,6 +14,7 @@ Terraform провайдер для платформы DECORT с API верси�
      - [Импортирование ресурсов](https://github.com/rudecs/terraform-provider-decort/wiki/05.01-Импортирование-ресурсов)
      - [Работа с таймаутами](https://github.com/rudecs/terraform-provider-decort/wiki/05.02-Работа-с-таймаутами)
      - [Восстановление ресурсов](https://github.com/rudecs/terraform-provider-decort/wiki/05.03-Восстановление-ресурсов)
+     - [Массовое создание ресурсов. Мета аргументы](https://github.com/rudecs/terraform-provider-decort/wiki/05.04-Массовое-создание-ресурсов.-Мета-аргументы)
 6. [Data source функции Terraform провайдера DECORT](https://github.com/rudecs/terraform-provider-decort/wiki/06.-Data-source-функции-Terraform-провайдера-DECORT)
      - [Пользовательская группа API](https://github.com/rudecs/terraform-provider-decort/wiki/06.01-Пользовательская-группа-API)
          - [**decort_resgroup**](https://github.com/rudecs/terraform-provider-decort/wiki/06.01.02-Data-функция-decort_resgroup-получение-информации-о-ресурсной-группе) - получение информации о ресурсной группе
