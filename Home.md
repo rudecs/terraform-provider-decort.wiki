@@ -11,6 +11,7 @@ Terraform провайдер для платформы DECORT с API верси�
      - [Переключение между группами API](https://github.com/rudecs/terraform-provider-decort/wiki/04.03-Переключение-между-группами-API)
      - [Получение gid или grid_id](https://github.com/rudecs/terraform-provider-decort/wiki/04.04-Получение-gid-или-grid_id)
 5. [Работа с terraform](https://github.com/rudecs/terraform-provider-decort/wiki/05.-Работа-с-terraform)
+     - [Установка Terraform](https://github.com/rudecs/terraform-provider-decort/wiki/05.06-Установка-Terraform)
      - [Импортирование ресурсов](https://github.com/rudecs/terraform-provider-decort/wiki/05.01-Импортирование-ресурсов)
      - [Работа с таймаутами](https://github.com/rudecs/terraform-provider-decort/wiki/05.02-Работа-с-таймаутами)
      - [Восстановление ресурсов](https://github.com/rudecs/terraform-provider-decort/wiki/05.03-Восстановление-ресурсов)
