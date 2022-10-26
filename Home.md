@@ -10,6 +10,7 @@ Terraform провайдер для платформы DECORT с API верси�
      - [Инициализация Terraform провайдера DECORT](https://github.com/rudecs/terraform-provider-decort/wiki/04.02-Инициализация-Terraform-провайдера-DECORT)
      - [Переключение между группами API](https://github.com/rudecs/terraform-provider-decort/wiki/04.03-Переключение-между-группами-API)
      - [Получение gid или grid_id](https://github.com/rudecs/terraform-provider-decort/wiki/04.04-Получение-gid-или-grid_id)
+     - [Сборка terraform провайдера в образ](https://github.com/rudecs/terraform-provider-decort/wiki/04.05-Сборка-terraform-провайдера-в-образ)
 5. [Работа с terraform](https://github.com/rudecs/terraform-provider-decort/wiki/05.-Работа-с-terraform)
      - [Установка Terraform](https://github.com/rudecs/terraform-provider-decort/wiki/05.06-Установка-Terraform)
      - [Импортирование ресурсов](https://github.com/rudecs/terraform-provider-decort/wiki/05.01-Импортирование-ресурсов)
