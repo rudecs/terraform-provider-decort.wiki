@@ -66,6 +66,14 @@ Terraform провайдер для платформы DECORT с API верси�
          - [**decort_disk_snapshot**](https://github.com/rudecs/terraform-provider-decort/wiki/06.01.44-Data-функция-decort_disk_snapshot-получение-информации-о-снимке-состояния) - получение информацуии о снимке состояния диска
          - [**decort_k8s**](https://github.com/rudecs/terraform-provider-decort/wiki/06.01.45-Data-функция-decort_k8s-получение-информации-о-кластере-k8s) - получение информацуии о кластере k8s
          - [**decort_k8s_list**](https://github.com/rudecs/terraform-provider-decort/wiki/06.01.46-Data-функция-decort_k8s_list-получение-информации-о-списке-кластеров-k8s) - получение информации о списке кластеров k8s
+         - [**decort_k8s_list_deleted**]() - получение информации о списке удаленных кластеров k8s
+         - [**decort_k8s_wg**]() - получение информации о группе воркеров кластера k8s
+         - [**decort_k8s_wg_list**]() - получение информации о списке групп воркеров кластера k8s
+         - [**decort_vins_audits**]() - получение информации о записи аудита для указанного vins
+         - [**decort_vins_ext_net_list**]() - получение информации о списке внешних сетей для указанного vins
+         - [**decort_vins_ip_list**]() - получение информации о зарезервированных ip адресах для указанного vins
+         - [**decort_vins_list_deleted**]() - получение информации о удаленных виртуальных сетях
+         - [**decort_vins_nat_rule_list**]() - получение информации о правилах NAT для указанного vins
      - [Административная группа API](https://github.com/rudecs/terraform-provider-decort/wiki/06.02-Административная-группа-API)
          - [**decort_kvmvm**](https://github.com/rudecs/terraform-provider-decort/wiki/06.02.01-Data-функция-decort_kvmvm-получение-информации-о-виртуальной-машине-на-базе-KVM) - получение информации о виртуальной машине, созданной на базе системы виртуализации KVM
          - [**decort_resgroup**](https://github.com/rudecs/terraform-provider-decort/wiki/06.02.02-Data-функция-decort_resgroup-получение-информации-о-ресурсной-группе) - получение информации о ресурсной группе
